@@ -1,12 +1,12 @@
 <div align="center">
 
-# Olá! Sou @vetedugiragira 👋
+# José Victor da Silva Pereira Ramos
 
-### Desenvolvimento web · Automação · Soluções digitais
+### Desenvolvedor em formação · Desenvolvimento web · Automação
 
-Transformo ideias em projetos práticos, explorando tecnologia, inteligência artificial e criação digital.
+Recife – PE · Buscando minha primeira oportunidade em desenvolvimento de software
 
-[Projetos de software](#-projetos-de-software) • [Criação e comunicação](#-criação-e-comunicação) • [Meu GitHub](https://github.com/vetedugiragira?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/josé-victor-899687327) · [Projetos](https://github.com/vetedugiragira?tab=repositories)
 
 </div>
 
@@ -14,111 +14,42 @@ Transformo ideias em projetos práticos, explorando tecnologia, inteligência ar
 
 ## Sobre mim
 
-Aprendo construindo e aprimorando soluções para problemas reais. Meus projetos exploram prospecção comercial, análise de tecnologias de sites e criação de materiais digitais. Uso inteligência artificial como apoio no desenvolvimento, na pesquisa e na criação, participando da definição das funcionalidades, dos testes de uso e das melhorias.
+Sou estudante e desenvolvedor em formação, com interesse em criar aplicações web, automatizar tarefas e transformar necessidades do dia a dia em soluções digitais. Aprendo por meio de projetos pessoais, trabalhando na definição de funcionalidades, implementação, testes e melhorias.
 
-## 🚀 Projetos de software
+Utilizo inteligência artificial como apoio à pesquisa, à prototipação e ao desenvolvimento. Busco minha primeira oportunidade profissional para ampliar meus conhecimentos e contribuir com uma equipe de tecnologia.
 
-### 01 — RastroLead
-**Prospecção comercial e criação de sites**
+## Formação
 
-Plataforma voltada à organização de oportunidades de negócios no Brasil e à criação de sites para empresas.
+- **Ensino médio — Colégio Múltiplo Ensino.**
+- **Art Suite — Escola SAGA | 2025–2026.** Curso livre de formação complementar em criação digital.
 
-- Busca e organização de empresas por nichos, como restaurantes, lojas, clínicas, bares e bistrôs.
-- Criação de sites com identidade visual, produtos, endereço e telefone.
-- Gerador de abordagens comerciais e organização de mensagens prontas.
-- Acesso ao WhatsApp com mensagem preenchida.
-- Seleção de empresas para uma fila de contatos, com envio confirmado manualmente.
-- Evolução do projeto para armazenamento em SQL e exportação de sites em HTML.
+## Projetos pessoais
 
-**Temas trabalhados:** interfaces web, organização de dados, personalização de sites e fluxo comercial.
+| Projeto | Objetivo e funcionalidades | Tecnologias |
+| --- | --- | --- |
+| [**RastroLead**](https://github.com/vetedugiragira/rastrolead) | Prospecção de negócios locais, filtros de busca, geração de prévias de sites, abordagens comerciais e acompanhamento de leads em Kanban. Integrações externas dependem de configuração. | Next.js, React, TypeScript, Tailwind CSS e SQLite |
+| [**Gateway Detector**](https://github.com/vetedugiragira/chk-gateway-beta) | Análise passiva de sinais públicos para identificar possíveis gateways de pagamento e descobrir sites por gateway, nicho e país. Resultados são estimativas baseadas em indícios. | Node.js, Express, JavaScript e API Serper |
+| [**Sentinela**](https://github.com/vetedugiragira/sentinela) | Monitoramento HTTP de sites, histórico de disponibilidade, registro de incidentes e exportação CSV. | Node.js, SQLite, JavaScript, HTML e CSS |
+| [**Estoque Fácil**](https://github.com/vetedugiragira/estoque-facil) | Cadastro de produtos e fornecedores, entradas e saídas, vendas, estornos e indicadores de estoque. | Node.js, SQLite, JavaScript, HTML e CSS |
 
-[🔗 Conhecer o RastroLead](https://rastrolead-studio.sugarycurry16.chatgpt.site)
+Os READMEs dos projetos apresentam instruções de execução, configuração e limites. Alguns repositórios ainda podem exigir acesso enquanto sua publicação é organizada.
 
-> O projeto passou por diferentes versões. A disponibilidade da demonstração e das integrações depende da configuração do ambiente.
+## Conhecimentos em desenvolvimento
 
----
+- **Web:** interfaces responsivas, JavaScript, TypeScript, React e Next.js.
+- **Backend e dados:** Node.js, APIs HTTP e persistência com SQLite.
+- **Integrações:** serviços de busca, Google Places e links de contato pelo WhatsApp.
+- **Qualidade:** tratamento de erros, validações e testes de regras de negócio.
+- **Criação digital:** identidade visual, diagramação e materiais digitais.
 
-### 02 — Gateway Detector
-**Identificação passiva de gateways de pagamento**
+Esses conhecimentos refletem minha prática e meu aprendizado nos projetos pessoais.
 
-Ferramenta criada para analisar sinais públicos de sites e identificar possíveis provedores de pagamento, apoiando pesquisas técnicas.
+## Criação e comunicação
 
-- Análise de URLs e identificação de múltiplas gateways.
-- Apresentação de indícios e pontuações de confiança.
-- Descoberta de sites por gateway, nicho e país, com foco posterior no Brasil.
-- Integração com serviços de busca para coleta de URLs.
-- Evolução por versões para corrigir resultados irrelevantes e falhas de integração.
-
-**Tecnologias trabalhadas:** Node.js, Express, frontend web, APIs de busca Brave Search e Serper e configuração por variáveis de ambiente.
-
-**Aprendizados:** integração com APIs, tratamento de erros HTTP, calibração de heurísticas e refinamento de filtros.
-
-> A identificação usa indícios públicos: uma pontuação representa uma estimativa e exige validação. O código das versões anteriores não está publicado neste portfólio.
+Também participei da criação de banners acadêmicos e materiais de conscientização sobre medicamentos e glicemia, com diagramação, ajustes visuais e versões em PDF e PowerPoint editável.
 
 ---
 
-### 03 — Sentinela
-**Monitoramento de disponibilidade de sites**
+**Objetivo profissional:** primeira oportunidade em desenvolvimento de software, com foco em aprendizado contínuo e construção de soluções úteis.
 
-- Verificações HTTP no servidor, intervalos configuráveis e histórico de 30 dias.
-- Abertura e resolução automática de incidentes, sem duplicar falhas consecutivas.
-- Exportação CSV, senha do workspace e bloqueio de destinos de redes privadas.
-- Demonstração simulada com monitores inicialmente pausados.
-
-**Tecnologias:** Node.js, SQLite, JavaScript, HTML e CSS, sem dependências externas.
-**Validação:** 6 testes automatizados de regras, agendamento, API em processo e autenticação.
-
-[Código e instruções — repositório privado](https://github.com/vetedugiragira/sentinela)
-
-> O monitoramento funciona enquanto o servidor está em execução. Alertas são exibidos no painel. Não há demonstração hospedada neste momento.
-
----
-
-### 04 — Estoque Fácil
-**Gestão de produtos, movimentações e vendas**
-
-- Produtos, fornecedores, estoque mínimo e exportação CSV.
-- Vendas com vários itens, baixa de estoque em transação e prevenção de duplicidade.
-- Cancelamento com estorno único e histórico de movimentações.
-- Indicadores de receita, margem bruta registrada e valorização do estoque.
-
-**Tecnologias:** Node.js, SQLite, JavaScript, HTML e CSS, sem dependências externas.
-**Validação:** 5 testes automatizados de saldo, transações, idempotência, estorno, persistência e API em processo.
-
-[Código e instruções — repositório privado](https://github.com/vetedugiragira/estoque-facil)
-
-> Ferramenta de gestão interna. Não processa pagamentos nem emite nota fiscal. Não há demonstração hospedada neste momento.
-
----
-
-## 🎨 Criação e comunicação
-
-Além de software, desenvolvi materiais acadêmicos e projetos visuais com apoio de ferramentas digitais e IA.
-
-| Projeto | Entregas e foco |
-| --- | --- |
-| **Medicamentos que podem alterar a glicemia** | Banner acadêmico, diagramação, ajustes de identidade visual e versões em PDF e PowerPoint editável. |
-| **Materiais de conscientização sobre medicamentos e glicemia** | Marcadores de páginas e pequenos impressos com mensagem educativa. |
-
-Os materiais com dados pessoais e as fotografias de terceiros não são disponibilizados neste repositório.
-
-## 🧰 Conhecimentos explorados nos projetos
-
-| Área | Aplicação |
-| --- | --- |
-| Desenvolvimento web | Interfaces, ferramentas no navegador e serviços com Node.js/Express. |
-| Integrações | Consumo de APIs de busca e links de contato pelo WhatsApp. |
-| Dados | Organização de empresas, filtros e evolução para armazenamento SQL no RastroLead. |
-| Pesquisa técnica | Análise de sinais públicos e avaliação de resultados. |
-| Comunicação visual | Banners, materiais impressos e documentos editáveis. |
-| Inteligência artificial | Apoio à prototipação, desenvolvimento e criação de conteúdo. |
-
----
-
-<div align="center">
-
-**Ideias, experimentação e melhoria contínua.**
-
-[Explore meus repositórios públicos →](https://github.com/vetedugiragira?tab=repositories)
-
-</div>
+[Conheça meus projetos no GitHub →](https://github.com/vetedugiragira?tab=repositories)

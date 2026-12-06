@@ -32,7 +32,7 @@ Utilizo inteligência artificial como apoio à pesquisa, à prototipação e ao 
 | [**Sentinela**](https://github.com/vetedugiragira/sentinela) | Monitoramento HTTP de sites, histórico de disponibilidade, registro de incidentes e exportação CSV. | Node.js, SQLite, JavaScript, HTML e CSS |
 | [**Estoque Fácil**](https://github.com/vetedugiragira/estoque-facil) | Cadastro de produtos e fornecedores, entradas e saídas, vendas, estornos e indicadores de estoque. | Node.js, SQLite, JavaScript, HTML e CSS |
 
-Os READMEs dos projetos apresentam instruções de execução, configuração e limites. Alguns repositórios ainda podem exigir acesso enquanto sua publicação é organizada.
+Os quatro projetos estão públicos. Seus READMEs apresentam instruções de execução, configuração e limites.
 
 ## Conhecimentos em desenvolvimento
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-# José Victor da Silva Pereira Ramos
+# José Victor
 
 ### Desenvolvedor em formação · Aplicações web · Automação
 
